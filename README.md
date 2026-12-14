@@ -1,6 +1,6 @@
 # ✦ Astral Hub
 
-58 scripts em um só lugar, sem key e tudo desbloqueado.
+59 scripts em um só lugar, sem key e tudo desbloqueado.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/naopodenamorar/astral_loader/main/AstralHub.lua"))()
